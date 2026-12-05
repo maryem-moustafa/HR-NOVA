@@ -4,6 +4,7 @@ import { BrowserRouter } from "react-router-dom";
 import App from "./App.jsx";
 import { applyLang, getLang } from "./lib/i18n.jsx";
 import "./styles.css";
+import "./public.css";
 
 applyLang(getLang());
 
